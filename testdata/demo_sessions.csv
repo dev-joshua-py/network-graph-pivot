@@ -1,0 +1,9 @@
+user,host,type
+alice,ws-alice,console
+alice,jump-01,ssh
+bob,ws-bob,console
+bob,fs-01,smb
+svc-backup,dc-01,winrm
+svc-backup,fs-01,local
+svc-backup,sql-01,local
+administrator,dc-01,console

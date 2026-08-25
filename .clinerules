@@ -1,0 +1,5 @@
+# Autonomous Execution Rules
+1. DO NOT STOP for minor errors. If a terminal command or test fails, read the error output, fix the code, and rerun the command automatically.
+2. Initialize all projects with their standard package managers (go mod init, pip install -r requirements.txt, npm init).
+3. Output all final compiled binaries or scripts into a `/build` or `/dist` folder.
+4. When a project is complete, write a `README.md` and announce "PROJECT COMPLETE. AWAITING NEXT TASK."

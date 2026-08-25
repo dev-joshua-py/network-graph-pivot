@@ -1,0 +1,9 @@
+src,dst,kind,cost
+vpn-gw,dmz-web01,route,
+vpn-gw,dmz-mail01,route,
+dmz-web01,jump-01,route,
+jump-01,dc-01,winrm,1.5
+dc-01,fs-01,route,
+dc-01,sql-01,route,
+fw-core,dc-01,trust,2
+fw-core,vpn-gw,route,

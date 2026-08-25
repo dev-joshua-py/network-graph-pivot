@@ -1,0 +1,18 @@
+# Local publishing helper (reads stored OS credentials; never commit)
+publish_github.ps1
+.commit-msg.txt
+.tag-msg.txt
+
+# Build artifacts
+build/
+*.exe
+*.test
+*.out
+
+# Editor / OS noise
+.vscode/
+.idea/
+*.swp
+*.swo
+Thumbs.db
+.DS_Store

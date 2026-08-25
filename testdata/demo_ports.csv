@@ -1,0 +1,17 @@
+host,port,proto,service,state
+vpn-gw,443,tcp,https,open
+vpn-gw,1194,udp,openvpn,open
+dmz-web01,80,tcp,http,open
+dmz-web01,443,tcp,https,open
+dmz-web01,22,tcp,ssh,open
+dmz-mail01,25,tcp,smtp,open
+dmz-mail01,993,tcp,imaps,open
+jump-01,22,tcp,ssh,open
+jump-01,3389,tcp,rdp,open
+dc-01,88,tcp,kerberos,open
+dc-01,389,tcp,ldap,open
+dc-01,445,tcp,smb,open
+dc-01,5985,tcp,winrm,open
+fs-01,445,tcp,smb,open
+sql-01,1433,tcp,mssql,open
+ot-historian,502,tcp,modbus,open

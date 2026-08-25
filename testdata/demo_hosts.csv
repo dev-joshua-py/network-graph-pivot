@@ -1,0 +1,12 @@
+id,ip,os,role,zone,critical
+vpn-gw,10.0.0.1,Linux 6.8,gateway,edge,false
+fw-core,10.0.0.2,PAN-OS 11,firewall,edge,false
+dmz-web01,10.0.1.10,Ubuntu 22.04,server,dmz,false
+dmz-mail01,10.0.1.20,Ubuntu 22.04,server,dmz,false
+jump-01,10.0.2.5,Windows Server 2022,server,mgmt,false
+dc-01,10.0.3.10,Windows Server 2022,domain-controller,core,true
+fs-01,10.0.3.20,Windows Server 2019,server,core,false
+sql-01,10.0.3.30,Windows Server 2022,server,core,true
+ws-alice,10.0.4.11,Windows 11,workstation,corp,false
+ws-bob,10.0.4.12,Windows 11,workstation,corp,false
+ot-historian,10.9.9.5,VxWorks,server,ot,false
